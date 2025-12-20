@@ -1,0 +1,9 @@
+#TUPLES 
+empty_tuple=()
+single_element_tuple=(1,)
+tuple_of_numbers=(1,2,3,4,5)
+mixed_tuple=(1,"hello",3.14,[1,2,3])
+print(empty_tuple)
+print(single_element_tuple)
+print(tuple_of_numbers)
+print(mixed_tuple)
